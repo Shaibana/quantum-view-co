@@ -1,4 +1,5 @@
 import { ExternalLink } from "lucide-react";
+import retailVideo from "@/assets/Retail_Analysis.mp4";
 
 const Projects = () => {
   const projects = [
@@ -53,11 +54,23 @@ const Projects = () => {
               className="group bg-card rounded-2xl shadow-soft hover:shadow-medium transition-all duration-300 overflow-hidden cursor-pointer animate-scale-in"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
-              {/* Placeholder for project image */}
-              <div className="h-48 bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center relative overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-br from-primary to-accent opacity-0 group-hover:opacity-10 transition-opacity duration-300" />
-                <ExternalLink className="text-primary opacity-40 group-hover:opacity-70 group-hover:scale-110 transition-all" size={48} />
-              </div>
+              {/* Project media */}
+              {index === 0 ? (
+                <video 
+                  className="h-48 w-full object-cover"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                >
+                  <source src={retailVideo} type="video/mp4" />
+                </video>
+              ) : (
+                <div className="h-48 bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center relative overflow-hidden">
+                  <div className="absolute inset-0 bg-gradient-to-br from-primary to-accent opacity-0 group-hover:opacity-10 transition-opacity duration-300" />
+                  <ExternalLink className="text-primary opacity-40 group-hover:opacity-70 group-hover:scale-110 transition-all" size={48} />
+                </div>
+              )}
               
               <div className="p-6">
                 <h3 className="text-xl font-semibold mb-3 text-foreground group-hover:text-primary transition-colors">
