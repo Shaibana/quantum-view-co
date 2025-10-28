@@ -55,7 +55,7 @@ const Projects = () => {
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               {/* Project media */}
-              {index === 0 ? (
+              {index === 1 ? (
                 <video 
                   className="h-48 w-full object-cover"
                   autoPlay
