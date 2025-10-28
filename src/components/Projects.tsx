@@ -1,6 +1,7 @@
 import { ExternalLink } from "lucide-react";
 import retailVideo from "@/assets/Retail_Analysis.mp4";
 import constructionVideo from "@/assets/Construction_Management.mp4";
+import retailSegmentVideo from "@/assets/Retail_Segment.mp4";
 
 const Projects = () => {
   const projects = [
@@ -56,7 +57,17 @@ const Projects = () => {
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               {/* Project media */}
-              {index === 1 ? (
+              {index === 0 ? (
+                <video 
+                  className="h-48 w-full object-cover"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                >
+                  <source src={retailSegmentVideo} type="video/mp4" />
+                </video>
+              ) : index === 1 ? (
                 <video 
                   className="h-48 w-full object-cover"
                   autoPlay
