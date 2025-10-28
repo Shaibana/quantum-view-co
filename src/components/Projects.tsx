@@ -1,5 +1,6 @@
 import { ExternalLink } from "lucide-react";
 import retailVideo from "@/assets/Retail_Analysis.mp4";
+import constructionVideo from "@/assets/Construction_Management.mp4";
 
 const Projects = () => {
   const projects = [
@@ -64,6 +65,16 @@ const Projects = () => {
                   playsInline
                 >
                   <source src={retailVideo} type="video/mp4" />
+                </video>
+              ) : index === 4 ? (
+                <video 
+                  className="h-48 w-full object-cover"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                >
+                  <source src={constructionVideo} type="video/mp4" />
                 </video>
               ) : (
                 <div className="h-48 bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center relative overflow-hidden">
