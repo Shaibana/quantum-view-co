@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Mail, MapPin, Linkedin, Send } from "lucide-react";
+import { Mail, MapPin, Linkedin, Send, Phone } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 const Contact = () => {
@@ -119,10 +119,25 @@ const Contact = () => {
                   <div>
                     <p className="font-semibold text-foreground mb-1">Email</p>
                     <a
-                      href="mailto:info@visionaryai.com"
+                      href="mailto:shaibaabdulkarim@gmail.com"
                       className="text-muted-foreground hover:text-primary transition-colors"
                     >
-                      info@visionaryai.com
+                      shaibaabdulkarim@gmail.com
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Phone className="text-primary" size={20} />
+                  </div>
+                  <div>
+                    <p className="font-semibold text-foreground mb-1">Phone</p>
+                    <a
+                      href="tel:+919846400071"
+                      className="text-muted-foreground hover:text-primary transition-colors"
+                    >
+                      +91 9846400071
                     </a>
                   </div>
                 </div>
@@ -144,7 +159,7 @@ const Contact = () => {
                   <div>
                     <p className="font-semibold text-foreground mb-1">LinkedIn</p>
                     <a
-                      href="https://linkedin.com"
+                      href="https://www.linkedin.com/in/shaiba-abdul-karim-79198b2a5/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-muted-foreground hover:text-primary transition-colors"

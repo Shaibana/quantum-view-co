@@ -61,7 +61,7 @@ const Footer = () => {
             <h4 className="font-semibold mb-4">Connect With Us</h4>
             <div className="flex gap-4">
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/shaiba-abdul-karim-79198b2a5/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-primary-foreground/10 rounded-lg flex items-center justify-center hover:bg-accent transition-all group"
