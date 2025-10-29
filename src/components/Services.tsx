@@ -1,7 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { Eye, BarChart3, Brain, ArrowRight } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 const Services = () => {
+  const navigate = useNavigate();
+  
   const services = [
     {
       icon: Eye,
@@ -9,6 +12,7 @@ const Services = () => {
       description:
         "Advanced face recognition, object detection, OCR, and video analytics powered by state-of-the-art deep learning models.",
       features: ["Face Recognition", "Object Detection", "OCR Solutions", "Video Analytics"],
+      link: "/computer-vision",
     },
     {
       icon: BarChart3,
@@ -21,6 +25,7 @@ const Services = () => {
         "Insights Automation",
         "Real-time Analytics",
       ],
+      link: "/data-analytics",
     },
     {
       icon: Brain,
@@ -33,6 +38,7 @@ const Services = () => {
         "AI Model Development",
         "Neural Networks",
       ],
+      link: "/data-science",
     },
   ];
 
@@ -81,6 +87,7 @@ const Services = () => {
                   <Button
                     variant="outline"
                     className="w-full group-hover:bg-primary group-hover:text-primary-foreground transition-all"
+                    onClick={() => navigate(service.link)}
                   >
                     Learn More
                     <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={16} />
