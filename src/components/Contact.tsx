@@ -119,10 +119,10 @@ const Contact = () => {
                   <div>
                     <p className="font-semibold text-foreground mb-1">Email</p>
                     <a
-                      href="mailto:shaibaabdulkarim@gmail.com"
+                      href="mailto:info@visionaryai.com"
                       className="text-muted-foreground hover:text-primary transition-colors"
                     >
-                      shaibaabdulkarim@gmail.com
+                      info@visionaryai.com
                     </a>
                   </div>
                 </div>
