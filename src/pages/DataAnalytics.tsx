@@ -3,6 +3,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft, ExternalLink } from "lucide-react";
+import candyAnalysisImg from "@/assets/candy-analysis.jpg";
+import railAnalysisImg from "@/assets/rail-analysis.jpg";
 
 const DataAnalytics = () => {
   const navigate = useNavigate();
@@ -12,6 +14,18 @@ const DataAnalytics = () => {
       title: "Financial Forecasting Tool",
       description: "Predictive modeling for market trends and risk assessment",
       tags: ["Data Analytics", "Finance"],
+    },
+    {
+      title: "Candy Market Share Analysis",
+      description: "Comprehensive sales analysis across manufacturers, brands, and distribution channels",
+      tags: ["Data Analytics", "Retail"],
+      image: candyAnalysisImg,
+    },
+    {
+      title: "UK Rail Traffic Analysis",
+      description: "Performance tracking and revenue analysis for rail operations",
+      tags: ["Data Analytics", "Transportation"],
+      image: railAnalysisImg,
     },
   ];
 
@@ -46,10 +60,18 @@ const DataAnalytics = () => {
                   className="group bg-card rounded-2xl shadow-soft hover:shadow-strong transition-all duration-300 overflow-hidden cursor-pointer animate-scale-in"
                   style={{ animationDelay: `${index * 0.1}s` }}
                 >
-                  <div className="h-64 bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center relative overflow-hidden">
-                    <div className="absolute inset-0 bg-gradient-to-br from-primary to-accent opacity-0 group-hover:opacity-10 transition-opacity duration-300" />
-                    <ExternalLink className="text-primary opacity-40 group-hover:opacity-70 group-hover:scale-110 transition-all" size={48} />
-                  </div>
+                  {project.image ? (
+                    <img 
+                      src={project.image} 
+                      alt={project.title}
+                      className="h-64 w-full object-cover"
+                    />
+                  ) : (
+                    <div className="h-64 bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center relative overflow-hidden">
+                      <div className="absolute inset-0 bg-gradient-to-br from-primary to-accent opacity-0 group-hover:opacity-10 transition-opacity duration-300" />
+                      <ExternalLink className="text-primary opacity-40 group-hover:opacity-70 group-hover:scale-110 transition-all" size={48} />
+                    </div>
+                  )}
                   
                   <div className="p-6">
                     <h3 className="text-2xl font-semibold mb-3 text-foreground group-hover:text-primary transition-colors">

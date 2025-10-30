@@ -2,6 +2,8 @@ import { ExternalLink } from "lucide-react";
 import retailVideo from "@/assets/Retail_Analysis.mp4";
 import constructionVideo from "@/assets/Construction_Management.mp4";
 import retailSegmentVideo from "@/assets/Retail_Segment.mp4";
+import candyAnalysisImg from "@/assets/candy-analysis.jpg";
+import railAnalysisImg from "@/assets/rail-analysis.jpg";
 
 const Projects = () => {
   const projects = [
@@ -34,6 +36,16 @@ const Projects = () => {
       title: "Customer Sentiment Analysis",
       description: "NLP-powered insights from customer feedback and reviews",
       tags: ["Data Science", "NLP"],
+    },
+    {
+      title: "Candy Market Share Analysis",
+      description: "Comprehensive sales analysis across manufacturers, brands, and distribution channels",
+      tags: ["Data Analytics", "Retail"],
+    },
+    {
+      title: "UK Rail Traffic Analysis",
+      description: "Performance tracking and revenue analysis for rail operations",
+      tags: ["Data Analytics", "Transportation"],
     },
   ];
 
@@ -87,6 +99,18 @@ const Projects = () => {
                 >
                   <source src={constructionVideo} type="video/mp4" />
                 </video>
+              ) : index === 6 ? (
+                <img 
+                  src={candyAnalysisImg} 
+                  alt="Candy Market Analysis Dashboard"
+                  className="h-48 w-full object-cover"
+                />
+              ) : index === 7 ? (
+                <img 
+                  src={railAnalysisImg} 
+                  alt="UK Rail Analysis Dashboard"
+                  className="h-48 w-full object-cover"
+                />
               ) : (
                 <div className="h-48 bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center relative overflow-hidden">
                   <div className="absolute inset-0 bg-gradient-to-br from-primary to-accent opacity-0 group-hover:opacity-10 transition-opacity duration-300" />
