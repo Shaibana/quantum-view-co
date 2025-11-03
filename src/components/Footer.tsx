@@ -17,7 +17,7 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <h3 className="text-2xl font-bold mb-4 bg-gradient-to-r from-primary-foreground to-accent bg-clip-text text-transparent">
-              VisionaryAI Labs
+              Quantisys
             </h3>
             <p className="text-primary-foreground/80 text-sm leading-relaxed">
               Seeing the future through intelligent data. Delivering cutting-edge AI
@@ -90,7 +90,7 @@ const Footer = () => {
 
         <div className="border-t border-primary-foreground/20 pt-8 text-center">
           <p className="text-primary-foreground/80 text-sm">
-            © {currentYear} VisionaryAI Labs. All rights reserved.
+            © {currentYear} Quantisys. All rights reserved.
           </p>
         </div>
       </div>

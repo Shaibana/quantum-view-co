@@ -34,7 +34,7 @@ const About = () => {
             About Us
           </h2>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            VisionaryAI Labs is a leading technology company specializing in artificial
+            Quantisys is a leading technology company specializing in artificial
             intelligence and computer vision solutions. We transform complex data into
             actionable insights, empowering businesses to make smarter, data-driven
             decisions.
